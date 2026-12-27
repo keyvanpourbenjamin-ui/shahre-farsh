@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" dir="rtl" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header
+      dir="rtl"
+      class="w-full bg-white border-b border-gray-200 shadow-sm"
+    >
+      <nav class="flex items-center justify-between px-12 py-3 gap-6">
+        <a href="../index.html">
+            <h2 class="text-2xl font-bold text-red-600 whitespace-nowrap">
+          شهر فرش
+        </h2>
+        </a>
+        <ul
+          class="flex items-center gap-6 text-sm text-red-700 whitespace-nowrap"
+        >
+          <li>
+            <a href="#" class="hover:text-red-500 transition"> خانه </a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-red-500 transition"> محصولات </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="border border-red-600 rounded px-3 py-2 hover:bg-red-600 hover:text-white transition"
+            >
+              پرداخت اقساط
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-red-500 transition"> شعب شهر فرش </a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-red-500 transition">
+              فرصت های شغلی
+            </a>
+          </li>
+
+          <li>
+            <button
+              class="bg-red-600 text-white px-3 py-2 rounded flex items-center gap-2 hover:bg-red-700 transition"
+            >
+              <i class="bx bx-user text-lg"></i>
+              ورود یا عضویت
+            </button>
+          </li>
+
+          <li>
+            <div
+              class="flex items-center border border-gray-300 rounded overflow-hidden"
+            >
+              <input
+                type="text"
+                placeholder="جست و جو در شهرفرش"
+                class="w-32 px-3 py-2 outline-none text-gray-700"
+              />
+
+              <button
+                class="border-r border-gray-300 px-3 py-2 text-red-600 hover:bg-gray-100"
+              >
+                <i class="bx bx-search text-xl"></i>
+              </button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </header>
+<div
+  id="phoneSection"
+  class="flex flex-col items-center gap-4 p-8 mt-5 mx-10 border-2 border-gray-300"
+>
+  <p class="text-sm text-gray-700">
+    برای ورود یا ثبت‌نام شماره تلفن همراه خود را وارد نمایید.
+  </p>
+
+  <div class="w-[445px]">
+    <input
+      type="text"
+      id="phoneNumber"
+      placeholder="09xxxxxxxxx"
+      
+      class="w-full border border-gray-300 rounded px-3 py-2 outline-none focus:border-red-500"
+    />
+    <p id="phoneMessage" class="text-xs mt-2"></p>
+  </div>
+
+  <button
+    id="continueButton"
+    type="button"
+    class="w-[445px] border border-red-600 text-red-600 rounded py-2 hover:bg-red-600 hover:text-white transition"
+  >
+    ادامه
+  </button>
+</div>
+
+
+<div
+  id="codeSection"
+  class="hidden flex flex-col items-center gap-4 p-8 mt-5 mx-10 border-2 border-gray-300"
+>
+  <p class="text-sm text-gray-700">
+    کد تأیید شش رقمی را وارد نمایید.
+  </p>
+
+  <div class="w-[445px]">
+    <input
+      type="text"
+      id="verificationCode"
+      placeholder="کد تأیید"
+      
+      class="w-full border border-gray-300 rounded px-3 py-2 outline-none focus:border-red-500"
+    />
+    <p id="codeMessage" class="text-xs mt-2"></p>
+  </div>
+
+  <button
+    id="verifyButton"
+    type="button"
+    class="w-[445px] border border-red-600 text-red-600 rounded py-2 hover:bg-red-600 hover:text-white transition"
+  >
+    تأیید کد
+  </button>
+</div>
+<div
+  id="welcomeSection"
+  class="hidden flex-col items-center gap-5 p-10 mt-5 mx-10 border border-gray-200 rounded-2xl shadow-lg bg-white"
+>
+  <div class="w-20 h-20 flex items-center justify-center rounded-full bg-green-100">
+    <i class="bx bx-check text-5xl text-green-600"></i>
+  </div>
+  <div class="text-center flex flex-col gap-3">
+    <h2 class="text-2xl font-bold text-gray-900">
+      ورود شما با موفقیت انجام شد!
+    </h2>
+    <p class="text-sm text-gray-500">
+      به خانواده بزرگ شهر فرش خوش آمدید.
+    </p>
+  </div>
+  <div class="w-full bg-gray-50 border border-gray-200 rounded-xl p-4 text-center">
+    <p class="text-sm text-gray-500 mb-2">
+      حساب کاربری شما با شماره زیر فعال شد:
+    </p>
+    <p id="welcomePhone" class="font-bold text-lg text-gray-800"></p>
+  </div>
+  <p class="text-xs text-gray-400">
+    از همراهی شما سپاسگزاریم ❤️
+  </p>
+</div>
+    <footer
+      dir="rtl"
+      class="w-full bg-[#c90027] text-white rounded-md px-2 py-4"
+    >
+      <section
+        class="flex items-center justify-center gap-8 pb-5 border-b border-white/10"
+      >
+        <p class="text-sm whitespace-nowrap">
+          ما را در شبکه‌های اجتماعی دنبال کنید
+        </p>
+
+        <div class="flex items-center gap-2 text-3xl">
+          <i class="bx bxl-youtube"></i>
+          <i class="bx bxl-facebook-circle"></i>
+          <i class="bx bxl-linkedin-square"></i>
+          <i class="bx bxl-instagram"></i>
+          <i class="bx bxl-telegram"></i>
+          <i class="bx bxl-twitter"></i>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-2 gap-8 py-4 border-b border-white/10">
+        <div
+          class="flex flex-col items-start mr-4 text-right gap-4 text-sm font-medium"
+        >
+          <p>هفت روز هفته، از ۸ صبح تا ۱۲ شب پاسخگوی شما همراهان هستیم.</p>
+
+          <p>شماره مرکز تماس: ۰۲۱۸۶۰۲</p>
+
+          <p>آدرس رایانامه: info@shahrfarsh.com</p>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <div class="flex w-full overflow-hidden rounded-sm">
+            <input
+              type="text"
+              placeholder="شماره همراه یا آدرس رایانامه"
+              class="w-1/3 min-w-0 bg-white text-gray-700 px-2 py-2 outline-none text-xs text-right"
+            />
+
+            <input
+              type="text"
+              placeholder="09xxxxxxxxx یا username@domain.com"
+              dir="ltr"
+              class="w-2/3 min-w-0 bg-white text-gray-700 px-2 py-2 outline-none text-xs text-left border-r border-gray-300"
+            />
+          </div>
+
+          <button
+            class="w-full bg-white text-gray-800 rounded-sm py-2 text-sm hover:bg-gray-100 transition"
+          >
+            ثبت نام در خبرنامه
+          </button>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-2 gap-4 pt-4">
+        <ul class="flex flex-col items-start mr-3 gap-1 text-sm font-medium">
+          <li class="flex items-center gap-2">
+            <i class="bx bxs-institution"></i>
+            <a href="#" class="hover:text-gray-200 transition">
+              سازمان های طرف قرارداد
+            </a>
+          </li>
+
+          <li class="flex items-center gap-2">
+            <i class="bx bx-credit-card"></i>
+            <a href="#" class="hover:text-gray-200 transition"> فرصت شغلی </a>
+          </li>
+
+          <li class="flex items-center gap-2">
+            <i class="bx bx-question-mark"></i>
+            <a href="#" class="hover:text-gray-200 transition">
+              سوالات متداول
+            </a>
+          </li>
+
+          <li class="flex items-center gap-2">
+            <i class="bx bxs-location-plus"></i>
+            <a href="#" class="hover:text-gray-200 transition">
+              معرفی شعب شهر فرش
+            </a>
+          </li>
+
+          <li class="flex items-center gap-2">
+            <i class="bx bxs-file-doc"></i>
+            <a href="#" class="hover:text-gray-200 transition"> خرید اقساطی </a>
+          </li>
+
+          <li class="flex items-center gap-2">
+            <i class="bx bxs-calendar-exclamation"></i>
+            <a href="#" class="hover:text-gray-200 transition">
+              درباره شهر فرش
+            </a>
+          </li>
+
+          <li class="flex items-center gap-2">
+            <i class="bx bx-support"></i>
+            <a href="#" class="hover:text-gray-200 transition">
+              ارتباط با ما
+            </a>
+          </li>
+        </ul>
+
+        <div
+          class="col-span-2 w-full bg-white text-[#c90027] text-xs text-center px-3 py-2 leading-6"
+        >
+          استفاده از مطالب فروشگاه اینترنتی شهر فرش فقط برای مقاصد غیر تجاری و
+          با ذکر منبع بلامانع است. کلیه حقوق این سایت متعلق به © شرکت داتیس
+          ایرانیان می‌باشد.
+
+          <br />
+
+          پیاده‌سازی و توسعه: تیم داخلی داتیس ایرانیان (شهر فرش)
+        </div>
+      </section>
+    </footer>
+    <script type="module" src="../js/login.js"></script>
+  </body>
+</html>

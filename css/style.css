@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@font-face {
+  font-family: vazirmatn;
+  src:
+    url(../assets/font/Vazirmatn-Regular.ttf) format(truetype),
+    url(../assets/font/Vazirmatn-Regular.eot) format(eot),
+    url(../assets/font/Vazirmatn-Regular.woff) format(woff),
+    url(../assets/font/Vazirmatn-Regular.woff2) format(woff2);
+}
+*{
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+  font-family: vazirmatn;
+}
+body {
+    background-color: white;
+    color: #303030;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark {
+    background-color: #181818;
+    color: white;
+}
+.megaMenu {
+    opacity: 0;
+    visibility: hidden;
+}
+.active{
+    opacity: 1;
+    visibility: visible;
+}
+
