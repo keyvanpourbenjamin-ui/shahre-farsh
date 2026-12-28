@@ -1,4 +1,13 @@
 "use strict"
+const mobileMenuBtn = document.querySelector("#mobileMenuBtn");
+const mobileMegaMenu = document.querySelector("#mobileMegaMenu");
+const closeMobileMenu = document.querySelector("#closeMobileMenu");
+mobileMenuBtn.addEventListener("click", () => {
+    mobileMegaMenu.classList.add("active");
+});
+closeMobileMenu.addEventListener("click", () => {
+    mobileMegaMenu.classList.remove("active");
+});
 const themeToggle = document.querySelector("#themeToggle");
 const themeDarkIcon = document.querySelector("#themeDarkIcon");
 const themeLightIcon = document.querySelector("#themeLightIcon");
@@ -43,7 +52,7 @@ const productMain=async () => {
         }
         const data = await res.json();
         productsTrack.innerHTML = data.slice(0, 12).map((c) => `
-            <div class="flex-none w-[calc((100%-10rem)/6)]">
+            <div class="product-card flex-none w-[calc((100%-10rem)/6)]">
                 <img src="${c.image}"
                     class="w-full h-[250px] object-contain border-2 border-[#333] rounded-2xl p-3"
                     alt="">
@@ -65,7 +74,8 @@ const productMain=async () => {
     }
 });
 productsPrev.addEventListener("click", () => {
-    if (productIndex < productCards.length - 6) {
+    if (productIndex < productCards.length - Math.floor(productsTrack.parentElement.offsetWidth / (productCards[0].offsetWidth + 32)))
+        {
         productIndex++;
         moveProductsSlider();
     }

@@ -56,13 +56,17 @@
           </button>
         </div>
 
-        <div class="text-red-600 font-bold text-3xl">شهر فرش</div>
+        <div class="siteLogo text-red-600 font-bold text-3xl">
+         <button type="button" class="mobileMenuBtn hidden" id="mobileMenuBtn">
+    <i class='bx bx-menu'></i>
+</button> 
+          شهر فرش</div>
       </div>
 
       <nav
         class="bg-[#303030] text-white h-[76px] flex items-center justify-between px-10 rounded-b-xl"
       >
-        <ul class="flex items-center gap-8 text-sm">
+        <ul class="desktopNav flex items-center gap-8 text-sm">
           <li>
             <a href="#">دسته بندی</a>
           </li>
@@ -105,7 +109,7 @@
           </li>
         </ul>
 
-        <ul class="flex items-center gap-6 border-r border-gray-500 pr-6">
+        <ul class="mobileNav flex items-center gap-6 border-r border-gray-500 pr-6">
           <li class="flex items-center gap-2">
             <i class="bx bxs-circle text-red-600"></i>
             فروش اقساطی
@@ -117,6 +121,29 @@
           </li>
         </ul>
       </nav>
+      <div id="mobileMegaMenu" class="hidden">
+
+    <div class="mobileMegaHeader">
+
+        <button id="closeMobileMenu" type="button">
+            <i class="bx bx-x"></i>
+        </button>
+
+        <div class="mobileMegaLogo">
+            شهر فرش
+        </div>
+    </div>
+    <div class="mobileMegaContent">
+        <ul>
+            <li><a href="#">کلاسیک</a></li>
+            <li><a href="#">فانتزی</a></li>
+            <li><a href="#">کودک</a></li>
+            <li><a href="#">دستباف</a></li>
+            <li><a href="#">تابلو فرش</a></li>
+            <li><a href="#">بیضی و گرد</a></li>
+        </ul>
+    </div>
+</div>
     </header>
 
     <main class="w-full px-8 py-8">
@@ -127,37 +154,17 @@
           class="block w-full h-auto object-cover"
         />
       </section>
-      <section
-        class="home-cards flex flex-row items-center justify-between gap-8 py-8"
-      >
-        <div
-          class="home-card-products flex-none w-1/3 h-[216px] overflow-hidden rounded-[30px]"
-        >
-          <img
-            src="assets/media/image/products.png"
-            alt="products"
-            class="w-full h-full object-cover block"
-          />
-        </div>
-        <div
-          class="home-card-installment w-1/3 h-[216px] overflow-hidden rounded-[30px]"
-        >
-          <img
-            src="assets/media/image/repayment.png"
-            alt="instalment"
-            class="w-full h-full object-cover block"
-          />
-        </div>
-        <div
-          class="home-card-branches w-1/3 h-[216px] overflow-hidden rounded-[30px]"
-        >
-          <img
-            src="assets/media/image/place.png"
-            alt="branches"
-            class="w-full h-full object-cover block"
-          />
-        </div>
-      </section>
+      <section class="home-cards grid grid-cols-3 items-center gap-8 py-8">
+    <div class="home-card-products w-full h-[216px] overflow-hidden rounded-[30px]">
+        <img src="assets/media/image/products.png" alt="products" class="w-full h-full object-cover block" />
+    </div>
+    <div class="home-card-installment w-full h-[216px] overflow-hidden rounded-[30px]">
+        <img src="assets/media/image/repayment.png" alt="instalment" class="w-full h-full object-cover block" />
+    </div>
+    <div class="home-card-branches w-full h-[216px] overflow-hidden rounded-[30px]">
+        <img src="assets/media/image/place.png" alt="branches" class="w-full h-full object-cover block" />
+    </div>
+</section>
       <section class="services-section w-full px-2 py-10">
         <h2
           class="services-title text-center text-3xl font-bold text-[#303030] mb-10"
